@@ -185,25 +185,10 @@ Una selección de proyectos que conectan desarrollo, creatividad y tecnología.
 </div>
 
 
-<div align="center">
+### Contribuciones animadas
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/deiviss2006/deiviss2006/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/deiviss2006/deiviss2006/output/github-snake.svg"
-    />
-    <img
-      alt="Animación de contribuciones de GitHub"
-      src="https://raw.githubusercontent.com/deiviss2006/deiviss2006/output/github-snake-dark.svg"
-      width="100%"
-    />
-  </picture>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/deiviss2006/deiviss2006/output/github-snake-dark.svg)
 
-</div>
 
 
 ---
